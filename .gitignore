@@ -1,0 +1,8 @@
+*.class
+.idea/
+out/
+bin/
+target/
+.DS_Store
+Thumbs.db
+.vscode/
